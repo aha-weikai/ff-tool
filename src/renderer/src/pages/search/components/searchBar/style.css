@@ -1,0 +1,3 @@
+.search-bar {
+  @apply bg-white  rounded-md overflow-hidden border-[#FAFAFA] border h-14  flex items-center;
+}

@@ -1,0 +1,19 @@
+/// 仅webkit可用
+.drag {
+  -webkit-app-region: drag;
+}
+
+.no-drag,
+input,
+select,
+textarea,
+option {
+  -webkit-app-region: no-drag;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  // padding: calc((100vw - 640px) / 2) calc((100vh - 310px) / 2);
+  background: skyblue;
+}
